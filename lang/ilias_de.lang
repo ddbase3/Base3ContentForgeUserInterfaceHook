@@ -1,0 +1,11 @@
+base3_contentforge_panel_title#:#Mit BASE3 ContentForge generieren
+base3_contentforge_panel_intro#:#Erzeuge an dieser Stelle eine generierte Datei. Der normale Upload bleibt oben unverändert verfügbar.
+base3_contentforge_open#:#Generator öffnen
+base3_contentforge_close#:#Generator schließen
+base3_contentforge_loading#:#ContentForge wird geladen ...
+base3_contentforge_error#:#ContentForge konnte nicht geladen werden.
+base3_contentforge_redirect#:#Die Datei wurde erstellt. Zurück zur Seitenansicht ...
+
+base3_contentforge_scorm_panel_title#:#SCORM mit BASE3 ContentForge generieren
+base3_contentforge_scorm_panel_intro#:#Erzeuge an dieser Stelle ein generiertes SCORM 1.2 Lernmodul. Der normale Upload bleibt oben unverändert verfügbar.
+base3_contentforge_scorm_redirect#:#Das SCORM-Lernmodul wurde erstellt. Die Modul-Einstellungen werden geöffnet ...

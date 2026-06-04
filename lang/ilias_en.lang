@@ -1,0 +1,11 @@
+base3_contentforge_panel_title#:#Generate with BASE3 ContentForge
+base3_contentforge_panel_intro#:#Create a generated file at this location. The regular upload remains available above.
+base3_contentforge_open#:#Open generator
+base3_contentforge_close#:#Close generator
+base3_contentforge_loading#:#Loading ContentForge ...
+base3_contentforge_error#:#ContentForge could not be loaded.
+base3_contentforge_redirect#:#The file was created. Returning to the page view ...
+
+base3_contentforge_scorm_panel_title#:#Generate SCORM with BASE3 ContentForge
+base3_contentforge_scorm_panel_intro#:#Create a generated SCORM 1.2 learning module at this location. The regular upload remains available above.
+base3_contentforge_scorm_redirect#:#The SCORM learning module was created. Opening the module settings ...

@@ -1,0 +1,52 @@
+.base3-contentforge-uihook-panel {
+	margin-top: 18px;
+	border: 1px solid #d9e0e8;
+	border-radius: 5px;
+	background: #fff;
+}
+
+.base3-contentforge-uihook-panel__header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 12px 14px;
+	background: #f7f9fb;
+	border-bottom: 1px solid #d9e0e8;
+}
+
+.base3-contentforge-uihook-panel__title {
+	font-weight: 600;
+	font-size: 16px;
+	margin: 0;
+}
+
+.base3-contentforge-uihook-panel__intro {
+	margin: 0;
+	color: #4b5563;
+	font-size: 13px;
+}
+
+.base3-contentforge-uihook-panel__body {
+	padding: 14px;
+}
+
+.base3-contentforge-uihook-panel__body[hidden] {
+	display: none;
+}
+
+.base3-contentforge-uihook-panel__placeholder {
+	padding: 12px;
+	border: 1px dashed #b8c4d2;
+	border-radius: 5px;
+	background: #fbfcfe;
+	color: #4b5563;
+}
+
+.base3-contentforge-uihook-panel .contentforge-step-widget {
+	margin: 0;
+}
+
+.base3-contentforge-uihook-redirect-notice {
+	margin: 1rem;
+}
