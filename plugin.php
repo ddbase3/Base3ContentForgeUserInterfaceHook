@@ -1,7 +1,7 @@
 <?php
 
 $id = 'Base3CFUIH';
-$version = '4.0.0';
+$version = '5.0.0';
 $ilias_min_version = '10.0';
 $ilias_max_version = '12.999';
 $responsible = 'Daniel Dahme';
